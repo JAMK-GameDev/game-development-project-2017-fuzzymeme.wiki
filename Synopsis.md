@@ -25,14 +25,14 @@ Boss.
 
 ### Game development
 Procedural level generation is new and exciting. 
-We need to emphasize on the code because we have 5 programmers and 0 artists, so rogue like works fine.
+We need to emphasize on the code because we have 5 programmers and 1 artist, so rogue like works fine.
 The core motivation of the main character is that she want's her teddy back.
 The game is settled in a world where an evil force is collecting cute things and turning them to evil. 
 The first priority is to generate a unique first level every time and make it playable with a character. 
 Goals for the team: good teamwork and everybody gets involved. 
 
 ### Target Group
-People who are into dark humor. The game contains blood and extreme cuteness. 
+People who are into dark humor. The game contains blood and extreme cuteness. Young adults and adults are the age group the game is targeting. Also the game is supposed to be hard, so hardcore gamers who like a challenge. The game is not meant for casual players, whom want a fast casual gaming experience. 
 
 ### Methods 
 Tools: Unity, C#, Slack, Visual Studio 2015, Github, Gimp 2, Blender, MagicaVoxel
