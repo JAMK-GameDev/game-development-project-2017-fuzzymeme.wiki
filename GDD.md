@@ -62,7 +62,7 @@ Design Document
 
 10. [Other Notes](#bookmark=id.r57nsvy2tsyz)
 
-# Game Overview* * *
+# Game Overview
 
 
 ## Summary
@@ -93,7 +93,7 @@ What is the pace of the game? Is it a race against time, or does it require care
 
 * Interesting algorithms?
 
-# System Design* * *
+# System Design
 
 
 ## Input
@@ -178,7 +178,7 @@ Some examples might be Portal’s portal system, Spelunky’s level generation, 
 
 * Observer pattern (event listening)
 
-# World Design* * *
+# World Design
 
 
 ## Setting
@@ -195,7 +195,7 @@ Time and place, if applicable. Medieval dungeon, perhaps?
 
 * Hell
 
-# Level Designs* * *
+# Level Designs
 
 
 ## Cell block
@@ -234,7 +234,7 @@ Might not succeed, but death comes either way
 
 … Add as many copies of the previous section as you need… Ctrl+Enter for a page break
 
-# Visual Design* * *
+# Visual Design
 
 
 ## Color Palette
@@ -271,7 +271,7 @@ What kind of visual effects are you going to need for this game?
 
 Motion blur? Bloom? Film noir?
 
-# Music / Sound Design* * *
+# Music / Sound Design
 
 
 ## Sound Palette / Instrumentation
@@ -442,7 +442,7 @@ Aim for a portion of the milestone every X days/weeks.
 
     * Done!
 
-# Other Notes* * *
+# Other Notes
 
 
 blah blah blah additional notes, logs, etc.
