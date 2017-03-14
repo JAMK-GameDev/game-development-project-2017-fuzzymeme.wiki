@@ -15,3 +15,15 @@ Right: They did several different versions from pretty anything in the game. Thi
 Wrong: Release was a complete mess. The client vanished and when they self-published the game, they didn't expect any visitors and didn't put in any ad systems to generate money. 
 
 (http://gamedesignreviews.com/reviews/excit-post-mortem/)
+
+
+**Johannes:**
+Right: The Power of Animation
+Juicy animations really can help to make a game more interesting and fun to play.
+
+
+Wrong: Balancing:
+They made levels which felt to be to difficult at the beginning for the gamers. The difficulty curve was going up to fast and people were frustrated.
+
+
+http://gamedesignreviews.com/reviews/excit-post-mortem/
