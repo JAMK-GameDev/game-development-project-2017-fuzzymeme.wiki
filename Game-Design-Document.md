@@ -32,12 +32,12 @@ Copyright info and credits and whatnot.
 ## 1. Overview
 
 ### 1.1 Theme / Setting / Genre
-	- <Insert Theme here>
+- <Insert Theme here>
 ### 1.2 Core Gameplay Mechanics Brief
-	- <Gameplay Mechanic #1>
-	- <Gameplay Mechanic #2>
-	- <Gameplay Mechanic #3>
-	- <Gameplay Mechanic #4>
+- <Gameplay Mechanic #1>
+- <Gameplay Mechanic #2>
+- <Gameplay Mechanic #3>
+- <Gameplay Mechanic #4>
 ### 1.3 Targeted platforms
 	- <Example Platform #1 Here>
 	- <Example Platform #2 Here>
