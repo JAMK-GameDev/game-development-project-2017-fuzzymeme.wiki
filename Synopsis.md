@@ -50,6 +50,7 @@ Joeli Pikkarainen: Programming, artist
 Johannes Neubauer: Programming, Level design
 Juho Nissi: Programming, Audio
 Matthias Schmidinger: Programming
+Harri Vastamäki: Artist
 
 The full game development would take about a year.
 The prototype done on this course will take 8 weeks. 
