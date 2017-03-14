@@ -1,280 +1,254 @@
-# Game Design Document (GDD)
-##Game Name Here
-###Design Document
+## Where's My Teddy
+### Design Document
 Copyright info and credits and whatnot.
 
-### Index
+## Index
 1. [**Overview**](#1-overview)   
-1.1 [Theme / Setting / Genre](#11-)   
-1.2 [Core Gameplay Mechanics Brief](#12-)   
-1.3 [Targeted platforms](#13-)   
-1.4 [Monetization model (Brief/Document)](#14-)   
-1.5 [Project Scope](#15-)   
-1.6 [Influences (Brief)](#16-)   
-1.7 [The elevator Pitch](#17-)   
-1.8 [Project Description (Brief)](#18-)   
-1.9 [Project Description (Detailed)](#19-)   
-2. [*What sets this project apart?*](#2-)   
-2.1 [Core Gameplay Mechanics (Detailed)](#21-)   
-3. [*Story and Gameplay*](#3-)   
-3.1 [Story (Brief)](#31-)   
-3.2 [Story (Detailed)](#32-)   
-3.3 [Gameplay (Brief)](#33-)   
-3.4 [Gameplay (Detailed)](#34-)   
-4. [*Assets Needed*](#4-)   
-4.1 [2D](#41-)   
-4.2 [3D](#42-)   
-4.3 [Sound](#43-)   
-4.4 [Code](#44-)   
-4.5 [Animation](#45-)   
-5. [*Schedule*](#5-)   
+1.1 [Theme / Setting / Genre](#11-Theme-Setting-Genre)   
+1.2 [Core Gameplay Mechanics Brief](#12-Core-Gameplay-Mechanics)   
+1.3 [Targeted platforms](#13-Target-platforms)   
+1.4 [Monetization model (Brief/Document)](#14-monetization-model)   
+1.5 [Project Scope](#15-project-scope)   
+1.6 [Influences (Brief)](#16-influences)   
+1.7 [The elevator Pitch](#17-the-elevator-pitch)   
+1.8 [Project Description (Brief)](#18-project-description(Brief))   
+1.9 [Project Description (Detailed)](#19-project-description(Detailed))   
+2. [*What sets this project apart?*](#2-What-Sets-This-Project-Apart)   
+2.1 [Core Gameplay Mechanics (Detailed)](#21-Core-Gameplay-Mechanics(Detailed))   
+3. [**Story and Gameplay**](#3-Story-and-Gameplay)   
+3.1 [Story (Brief)](#31-Story-(Brief))   
+3.2 [Story (Detailed)](#32-Story-(Detailed))   
+3.3 [Gameplay (Brief)](#33-Gameplay-(Brief))   
+3.4 [Gameplay (Detailed)](#34-Gameplay-(Detailed))   
+4. [**Assets Needed**](#4-Assets-needed)   
+4.1 [2D](#41-2d)   
+4.2 [3D](#42-3d)   
+4.3 [Sound](#43-Sound)   
+4.4 [Code](#44-Code)   
+4.5 [Animation](#45-Animation)   
+5. [**Schedule**](#5-Schedule)   
 
 
-Game Overview
-Summary
-Gameplay
-Mindset
-Highlights
-System Design
-Input
-Output
-Behaviors
-Requirements
-Unique Systems
-Other Systems
-World Design
-Setting
-Subsettings
-Level Designs
-Visual Design
-Color Palette
-Stylistic Attributes / Elements
-Effects
-Music/Sound Design
-Sound Palette / Instrumentation
-Stylistic Attributes / Elements
-Effects
-Required Assets
-Schedule
-Other Notes
-
-Game Overview
-Summary
-Brief summary of the game. A kind of elevator pitch. Keep it simple.
-Gameplay
-What role will the player take on? What is their *goal*, what *obstacles* stand in their way, and what are the *tactics* they'll use to overcome them?
-Mindset
-How will the player feel throughout the game? What is their initial *expectation*? Should they feel powerful enough to overcome all the *obstacles* right out of the gate? Or should they feel overwhelmed at the challenge, in search of the proper *tactics*?
+## 1. Overview
 
-What is the pace of the game? Is it a race against time, or does it require careful and deliberate planning/exploration?
+### 1.1 Theme / Setting / Genre
+	- <Insert Theme here>
+### 1.2 Core Gameplay Mechanics Brief
+	- <Gameplay Mechanic #1>
+	- <Gameplay Mechanic #2>
+	- <Gameplay Mechanic #3>
+	- <Gameplay Mechanic #4>
+### 1.3 Targeted platforms
+	- <Example Platform #1 Here>
+	- <Example Platform #2 Here>
+	- <Example Platform #3 Here>
 
-Highlights
-What makes this game stand out?
-Are there any new mechanics?
-New uses of old mechanics?
-Interesting aesthetics?
-Twists?
-Interesting algorithms?
-System Design
-Input
-How will the player interact with the game? Keyboard, mouse, joystick?
-What kind of actions will the player be able to perform?
-Walking, running, shooting, jumping, attacks, combo moves, etc?
-If there are too many, how can you make them easy to use?
-Output
-What kind of reactions will the system generate?
-What happens when a player collides with another entity?
-Will platforms fall when walked on? Will enemies get knocked back on attack?
-Will enemies need to respond to the actions of other enemies?
-
-Behaviors
-Player
-Can directly listen for input
-Can spawn variety of projectiles
-Enemies
-Can spawn variety of projectiles
-Can follow paths
-Can be knocked back (by projectile)
-Can be stunned (by projectile)
-Uses state machines
-Switches/buttons
-Can be toggled
-Can interact with platforms
-Can spawn projectiles and enemies
-Platforms
-Can follow paths
-Can be switched on and off
-Props
-Can be interacted with (rigid body)
-
-
-Requirements
-Unique Systems
-Are there any unique systems/algorithms you’re going to have to implement? Describe them, and the process you’re planning to use to implement them.
-
-Some examples might be Portal’s portal system, Spelunky’s level generation, or Spore’s character designer
-Other Systems
-Scene graph
-Application state management
-Nav meshes
-Bezier paths
-A* path finding
-FSMs, decision trees
-Observer pattern (event listening)
-
-
-World Design
-Setting
-Time and place, if applicable. Medieval dungeon, perhaps?
-Subsettings
-Cell block
-Torture chamber
-Crypt
-Hell
+### 1.4 Project Scope 
+	- <Game Time Scale>
+		- Cost? (How much will it cost?)
+- Time Scale (How long will it take to make this game?)
+- <Team Size>
+	- <Core Team>
+		- Team Member name?
+			- What does he/she do?
+			- <Cost to employ them full time or part time>
+		- etc. 
+(List as many core team members as you need to)
+- <Marketing Team>
+		- Team Member name?
+			- What does he/she do?
+			- <Cost to employ them full time or part time>
+		- Etc.
+(List as many marketing team members as you need to)
+	- <Licenses / Hardware / Other Costs>
+	- <Total Costs with breakdown>
 
 
-
-Level Designs
-Cell block
-Goals
-Escape
-Obstacles
-Cell door, guards
-Tactics
-Murder guard, steal key
-Expectation
-Might not succeed, but death comes either way
-Learned Mechanics
-Explicitly taught
-Call for attention / distract.
-Attack
-Implicitly learned
-Enemies follow sounds
-Attacks can be blocked
-Dead enemies drop loot
-
-… Add as many copies of the previous section as you need… Ctrl+Enter for a page break
-Visual Design
-Color Palette
-What kind of color scheme are you planning to use?
-Dull, desaturated colors?
-Lively, vibrant colors?
 
-How will they be applied to the game objects? Will they be silhouettes? Will they be outlined? Will they be shaded? How so?
 
-Is there an existing work or two you want to draw from? Reference material is key.
 
-Stylistic Attributes / Elements
-Any particular visual motifs (signature shapes/effects) you're planning to incorporate into the overall style?
 
-Cute, round shapes? Aggressive, harsh triangles? Obscured silhouettes?
 
-What about design languages? Should enemies or hazards be of a certain color or shape?
 
-What about to call attention to specific parts of the game?
-Nostalgic film noir, tense wide angle cameras, glitchy static?
 
-Any visual influences (cultural, setting)?
-Mayan, celtic, post-apocalyptic dystopia, alien, etc.?
-Effects
-What kind of visual effects are you going to need for this game?
-Motion blur? Bloom? Film noir?
-
-Music / Sound Design
-Sound Palette / Instrumentation
-What are you going for with the instrumentation?
-Dark, bassy tones? Happy, high-pitched tones?
 
-Even electronically synthesized instruments can use a well-grounded basis. What real instruments do you want to base your palette on?
-Where is the emphasis, which instruments (if any) will carry the focus?
 
-Is there an existing song or two you want to draw from? Reference material is key.
-Stylistic Attributes / Elements
-Any particular musical/auditory motifs (signature phrases/effects) you're planning to incorporate?
 
-Does the game have a specific 'theme' you want to reuse throughout the soundtrack?
 
-Will you use musical cues to draw attention to certain parts of the game?
-Effects
-What post-processing techniques are you going to need?
-Cross-fading? Reverberation? Filters?
-
-Required Assets
 
-These should probably be roughly in order of use!
-Visual
-Models
-Characters
-Player
-Enemy
-Props
-Vase
-Animations
-Player
-Idle
-Walk
-Attack
-Hit
-Death
-Enemy
-Idle
-Walk
-Attack
-Hit
-Death
-Maps
-Cell block
-Crypt
 
-
-Audio
-Music
-Cell block theme
-Battle variation
-Sounds
-Foot Steps
-Soft
-Hard
-Jumping
-Lift-off
-Landing
-Combat
-Hit
-Block
-...
 
-
-Schedule
+### 1.5 Influences (Brief)
+	- <Influence #1>
+		- <Medium> (Television, Games, Literature, Movies, etc.)
+- /Explain why this is an influence in 1 Paragraph or less/
+	- <Influence #2>
+		- <Medium> (Television, Games, Literature, Movies, etc.)
+		- /Explain Why in 1 Paragraph or less/
+- /Explain why this is an influence in 1 Paragraph or less/
+	- <Influence #3>
+		- <Medium> (Television, Games, Literature, Movies, etc.)
+- /Explain why this is an influence in 1 Paragraph or less/
+	- <Influence #4>
+		- <Medium> (Television, Games, Literature, Movies, etc.)
+		- /Explain Why in 1 Paragraph or less/
+- /Explain why this is an influence in 1 Paragraph or less/
 
-A rough list of steps towards release.
-Aim for a portion of the milestone every X days/weeks.
+### 1.6 The elevator Pitch
+<A one sentence pitch for your game.> 
+Pretend that your were pitching your game to a executive going to the elevator. You have less than 60 Seconds.
 
-Pre-alpha
-Player
-Obstacles
-Basic Enemies
-Basic Level Designs
-Temporary graphics
-Game should be playable and the concept should be roughly defined
-Alpha
-Advanced obstacles
-Advanced enemies
-Rough draft graphics/music/sounds
-Rough level designs and level-specific assets
-Game should be near complete and somewhat optimized
-Assets should be roughed out but well-defined
-Beta
-Complete set of obstacles/enemies
-Complete levels
-Finished assets
-Debug, debug, debug
-Optimize, optimize, optimize
-Gamma/delta
-Release candidates
-Finalize debugging
-Omega/final!
-Done!
+### 1.7 Project Description (Brief):
 
-
-Other Notes
-blah blah blah additional notes, logs, etc.
+<Two Paragraphs at least>
+<No more than three paragraphs>
+
+
+
+
+
+
+
+### 1.8 Project Description (Detailed)
+
+<Four Paragraphs or more If needs be>
+<No more than six paragraphs>
+
+## 2. What sets this project apart?
+	- <Reason #1>
+	- <Reason #2>
+	- <Reason #3>
+	- <Reason #4>
+	- <etc.>
+### 2.1 Core Gameplay Mechanics (Detailed)
+	- <Core Gameplay Mechanic #1>
+		- <Details>
+			/Describe in 2 Paragraphs or less/
+		- <How it works>
+			/Describe in 2 Paragraphs or less/
+	- <Core Gameplay Mechanic #2>
+		- <Details>
+			/Describe in 2 Paragraphs or less/
+		- <How it works>
+			/Describe in 2 Paragraphs or less/
+	- <Core Gameplay Mechanic #3>
+		- <Details>
+			/Describe in 2 Paragraphs or less/
+		- <How it works>
+			/Describe in 2 Paragraphs or less/
+	- <Core Gameplay Mechanic #4>
+		- <Details>
+			/Describe in 2 Paragraphs or less/
+		- <How it works>
+			/Describe in 2 Paragraphs or less/
+
+
+
+
+
+## 3. Story and Gameplay
+
+### 3.1 Story (Brief)
+
+<The Summary or TL;DR version of below>
+### 3.2 Story (Detailed)
+
+<Go into as much detail as needs be>
+<Spare no detail>
+<Use Mind Mapping software to get your point across>
+
+### 3.3 Gameplay (Brief)
+<The Summary version of below>
+### 3.4 Gameplay (Detailed)
+<Go into as much detail as needs be>
+<Spare no detail>
+<Combine this with the game mechanics section above>
+
+## 4. Assets Needed
+
+### 4.1 2D
+	- Textures
+		- Environment Textures
+	- Heightmap data (If applicable)
+		- List required data required - Example: DEM data of the entire UK.
+	- Etc.
+### 4.2 3D
+	- Characters List
+		- Character #1
+		- Character #2
+		- Character #3
+		- etc.
+	- Environmental Art Lists
+		- Example #1
+		- Example #2 
+		- Example #3
+		- etc.
+### 4.3 Sound
+	- Sound List (Ambient)
+		- Outside
+			- Level 1
+			- Level 2 
+			- Level 3
+			- etc.
+		- Inside
+			- Level 1
+			- Level 2
+			- Level 3
+			- etc.
+
+
+- Sound List (Player)
+		- Character Movement Sound List
+			- Example 1
+			- Example 2
+- etc. 
+		- Character Hit / Collision Sound list
+- Example 1
+			- Example 2
+- etc.
+		- Character on Injured / Death sound list
+			- Example 1
+			- Example 2
+			- etc.
+
+- Code
+	- Character Scripts (Player Pawn/Player Controller)
+	- Ambient Scripts (Runs in the background)
+	- Example
+- NPC Scripts
+	- Example
+	- etc.
+### 4.4 Animation
+	- Environment Animations 
+		- Example
+		- etc.
+	- Character Animations 
+		- Player
+- Example 
+- etc.
+		- NPC
+			- Example
+			- etc.
+
+
+## 5. Schedule
+	- <Object #1>
+		- Time Scale
+			- Milestone 1
+			- Milestone 2
+			- Etc.
+	- <Object #2>
+		- Time Scale
+			- Milestone 1
+			- Milestone 2
+			- Etc.
+	- <Object #3>
+		- Time Scale
+			- Milestone 1
+			- Milestone 2
+			- Etc.
+	- <Object #4>
+		- Time Scale
+			- Milestone 1
+			- Milestone 2
+			- Etc.
