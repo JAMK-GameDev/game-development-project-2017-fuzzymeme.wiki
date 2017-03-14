@@ -7,3 +7,11 @@ The team didn't use enough time to make sure they had defined everything that ne
 That lead to some of the tools they used having only basic or less than basic functionality to create the content. 
    
 (http://www.gamasutra.com/view/feature/197269/postmortem_kingdoms_of_amalur_.php)
+
+
+**Eppu:**
+Right: They did several different versions from pretty anything in the game. This helped them pick the best, easily understandable assets for the game.
+
+Wrong: Release was a complete mess. The client vanished and when they self-published the game, they didn't expect any visitors and didn't put in any ad systems to generate money. 
+
+(http://gamedesignreviews.com/reviews/excit-post-mortem/)
