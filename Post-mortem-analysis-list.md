@@ -32,6 +32,10 @@ http://gamedesignreviews.com/reviews/excit-post-mortem/
 
 **Juho:**
 
+Right: Emphasis on accurate scheduling.   
+The production of Splinter Cell for the PS2 took no more than four months. We didn't have much say when it came to setting the due date for master; Ubi Soft was adamant that the game be released by the end of its 2003 fiscal year. Yet we couldn't start production early, since the Xbox version was still under development.   
+
+(http://www.gamasutra.com/view/feature/131239/postmortem_tom_clancys_splinter_.php)
 
 What went wrong: Small Features With Big Impact   
 Although we took so much care into polishing the game, some areas still fell short. One thing we never were satisfied with was the scoring system. It was flawed from the beginning.    
