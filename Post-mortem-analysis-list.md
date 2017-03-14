@@ -30,7 +30,8 @@ They made levels which felt to be to difficult at the beginning for the gamers. 
 http://gamedesignreviews.com/reviews/excit-post-mortem/
 
 
-**Juho**
+**Juho:**
+
 What went wrong: Small Features With Big Impact 
 Although we took so much care into polishing the game, some areas still fell short. One thing we never were satisfied with was the scoring system. It was flawed from the beginning.
 They seem like small details but they ruined the experience for a lot of players and made us miss some important opportunities.
