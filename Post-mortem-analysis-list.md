@@ -18,6 +18,7 @@ Wrong: Release was a complete mess. The client vanished and when they self-publi
 
 
 **Johannes:**
+
 Right: The Power of Animation
 Juicy animations really can help to make a game more interesting and fun to play.
 
