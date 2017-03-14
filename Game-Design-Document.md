@@ -39,59 +39,36 @@ Copyright info and credits and whatnot.
 - <Gameplay Mechanic #3>
 - <Gameplay Mechanic #4>
 ### 1.3 Targeted platforms
-	- <Example Platform #1 Here>
-	- <Example Platform #2 Here>
-	- <Example Platform #3 Here>
+- <Example Platform #1 Here>
+- <Example Platform #2 Here>
+- <Example Platform #3 Here>
 
 ### 1.4 Project Scope 
-	- <Game Time Scale>
-		- Cost? (How much will it cost?)
+- <Game Time Scale>
+- Cost? (How much will it cost?)
 - Time Scale (How long will it take to make this game?)
 - <Team Size>
-	- <Core Team>
-		- Team Member name?
-			- What does he/she do?
-			- <Cost to employ them full time or part time>
-		- etc. 
+    - <Core Team>
+	- Team Member name?
+	    - What does he/she do?
+	    - <Cost to employ them full time or part time>
+	    - etc. 
 (List as many core team members as you need to)
-- <Marketing Team>
-		- Team Member name?
-			- What does he/she do?
-			- <Cost to employ them full time or part time>
-		- Etc.
-(List as many marketing team members as you need to)
-	- <Licenses / Hardware / Other Costs>
-	- <Total Costs with breakdown>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ### 1.5 Influences (Brief)
-	- <Influence #1>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
+- <Influence #1>
+	- <Medium> (Television, Games, Literature, Movies, etc.)
 - /Explain why this is an influence in 1 Paragraph or less/
-	- <Influence #2>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
-		- /Explain Why in 1 Paragraph or less/
+- <Influence #2>
+	- <Medium> (Television, Games, Literature, Movies, etc.)
+	- /Explain Why in 1 Paragraph or less/
 - /Explain why this is an influence in 1 Paragraph or less/
-	- <Influence #3>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
+- <Influence #3>
+	- <Medium> (Television, Games, Literature, Movies, etc.)
 - /Explain why this is an influence in 1 Paragraph or less/
-	- <Influence #4>
-		- <Medium> (Television, Games, Literature, Movies, etc.)
-		- /Explain Why in 1 Paragraph or less/
+- <Influence #4>
+	- <Medium> (Television, Games, Literature, Movies, etc.)
+	- /Explain Why in 1 Paragraph or less/
 - /Explain why this is an influence in 1 Paragraph or less/
 
 ### 1.6 The elevator Pitch
@@ -104,53 +81,45 @@ Pretend that your were pitching your game to a executive going to the elevator. 
 <No more than three paragraphs>
 
 
-
-
-
-
-
 ### 1.8 Project Description (Detailed)
 
 <Four Paragraphs or more If needs be>
 <No more than six paragraphs>
 
 ## 2. What sets this project apart?
-	- <Reason #1>
-	- <Reason #2>
-	- <Reason #3>
-	- <Reason #4>
-	- <etc.>
+- <Reason #1>
+- <Reason #2>
+- <Reason #3>
+- <Reason #4>
+- <etc.>
 ### 2.1 Core Gameplay Mechanics (Detailed)
-	- <Core Gameplay Mechanic #1>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-	- <Core Gameplay Mechanic #2>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-	- <Core Gameplay Mechanic #3>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-	- <Core Gameplay Mechanic #4>
-		- <Details>
-			/Describe in 2 Paragraphs or less/
-		- <How it works>
-			/Describe in 2 Paragraphs or less/
-
-
-
-
+- <Core Gameplay Mechanic #1>
+	- <Details>
+	/Describe in 2 Paragraphs or less/
+	- <How it works>
+	/Describe in 2 Paragraphs or less/
+- <Core Gameplay Mechanic #2>
+	- <Details>
+		/Describe in 2 Paragraphs or less/
+	- <How it works>
+		/Describe in 2 Paragraphs or less/
+- <Core Gameplay Mechanic #3>
+	- <Details>
+		/Describe in 2 Paragraphs or less/
+	- <How it works>
+		/Describe in 2 Paragraphs or less/
+- <Core Gameplay Mechanic #4>
+	- <Details>
+		/Describe in 2 Paragraphs or less/
+	- <How it works>
+		/Describe in 2 Paragraphs or less/
 
 ## 3. Story and Gameplay
 
 ### 3.1 Story (Brief)
 
 <The Summary or TL;DR version of below>
+
 ### 3.2 Story (Detailed)
 
 <Go into as much detail as needs be>
@@ -167,88 +136,88 @@ Pretend that your were pitching your game to a executive going to the elevator. 
 ## 4. Assets Needed
 
 ### 4.1 2D
-	- Textures
-		- Environment Textures
-	- Heightmap data (If applicable)
-		- List required data required - Example: DEM data of the entire UK.
-	- Etc.
+- Textures
+	- Environment Textures
+- Heightmap data (If applicable)
+	- List required data required - Example: DEM data of the entire UK.
+- Etc.
 ### 4.2 3D
-	- Characters List
-		- Character #1
-		- Character #2
-		- Character #3
-		- etc.
-	- Environmental Art Lists
-		- Example #1
-		- Example #2 
-		- Example #3
-		- etc.
+- Characters List
+	- Character #1
+	- Character #2
+	- Character #3
+	- etc.
+- Environmental Art Lists
+	- Example #1
+	- Example #2 
+	- Example #3
+	- etc.
 ### 4.3 Sound
-	- Sound List (Ambient)
-		- Outside
-			- Level 1
-			- Level 2 
-			- Level 3
-			- etc.
-		- Inside
-			- Level 1
-			- Level 2
-			- Level 3
-			- etc.
+- Sound List (Ambient)
+	- Outside
+		- Level 1
+		- Level 2 
+		- Level 3
+		- etc.
+	- Inside
+	        - Level 1
+		- Level 2
+		- Level 3
+		- etc.
 
 
 - Sound List (Player)
-		- Character Movement Sound List
-			- Example 1
-			- Example 2
+	- Character Movement Sound List
+		- Example 1
+		- Example 2
 - etc. 
-		- Character Hit / Collision Sound list
+	- Character Hit / Collision Sound list
 - Example 1
-			- Example 2
+		- Example 2
 - etc.
-		- Character on Injured / Death sound list
-			- Example 1
-			- Example 2
-			- etc.
+	- Character on Injured / Death sound list
+		- Example 1
+		- Example 2
+		- etc.
 
 - Code
-	- Character Scripts (Player Pawn/Player Controller)
-	- Ambient Scripts (Runs in the background)
-	- Example
+- Character Scripts (Player Pawn/Player Controller)
+- Ambient Scripts (Runs in the background)
+- Example
 - NPC Scripts
 	- Example
 	- etc.
 ### 4.4 Animation
-	- Environment Animations 
-		- Example
-		- etc.
-	- Character Animations 
-		- Player
+- Environment Animations 
+	- Example
+	- etc.
+- Character Animations 
+	- Player
 - Example 
 - etc.
-		- NPC
-			- Example
-			- etc.
+	- NPC
+		- Example
+		- etc.
 
 
 ## 5. Schedule
-	- <Object #1>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
-	- <Object #2>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
-	- <Object #3>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
-	- <Object #4>
-		- Time Scale
-			- Milestone 1
-			- Milestone 2
-			- Etc.
+- <Object #1>
+	- Time Scale
+		- Milestone 1
+		- Milestone 2
+		- Etc.
+- <Object #2>
+	- Time Scale
+		- Milestone 1
+		- Milestone 2
+		- Etc.
+- <Object #3>
+	- Time Scale
+		- Milestone 1
+		- Milestone 2
+		- Etc.
+- <Object #4>
+	- Time Scale
+		- Milestone 1
+		- Milestone 2
+		- Etc.
