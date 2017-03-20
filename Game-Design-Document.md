@@ -147,10 +147,10 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
          - Slot 1 to 3 represent weapons you can pick up and use during your adventure
 
 - Pause/unpause    
-       - (SPACE) key to freeze the game or to continue it<Details>
-
-- Open/close menu
-       - (ESC) Key to pause and enter the menu
+       - (SPACE) key to freeze the game or to continue it    
+    
+- Open/close menu    
+       - (ESC) Key to pause and enter the menu    
 
 ## 3. Story and Gameplay
 
@@ -224,29 +224,34 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Reload sound
         - One liners
 
-- Code
-- Character Scripts (Player Pawn/Player Controller)
-        - PlayerMovement
-        - CameraMovement
-        - WeaponSystem
-        - Inventory
-        - Stats
-        - PlayerAnimation
+### 4.4 Code   
+- Character Scripts   
+        - PlayerMovement   
+        - CameraMovement   
+        - WeaponSystem   
+        - Inventory   
+        - Stats   
+        - PlayerAnimation   
 
-- Ambient Scripts (Runs in the background)
-        - Level Generation
-        - Entrances
-        - Music
-        - EnvironmentAnimations
+- Ambient Scripts (Runs in the background)   
+        - Level Generation   
+        - Entrances   
+        - Music   
+        - EnvironmentAnimations   
 
-- NPC Scripts
-	- ItemDropping
-        - WeaponSystem
-        - Stats
-        - AI
-        - Spawning
-- Boss
-### 4.4 Animation
+- NPC Scripts   
+	- ItemDropping   
+        - WeaponSystem   
+        - Stats   
+        - AI   
+        - Spawning   
+- Boss   
+        - AI   
+        - ItemDropping   
+        - WeaponSystem   
+        - Stats   
+
+### 4.5 Animation
 - Environment Animations 
 	- Pathway entrances
 
@@ -267,23 +272,4 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Melee
 
 ## 5. Schedule
-- <Object #1>
-	- Time Scale
-		- Milestone 1
-		- Milestone 2
-		- Etc.
-- <Object #2>
-	- Time Scale
-		- Milestone 1
-		- Milestone 2
-		- Etc.
-- <Object #3>
-	- Time Scale
-		- Milestone 1
-		- Milestone 2
-		- Etc.
-- <Object #4>
-	- Time Scale
-		- Milestone 1
-		- Milestone 2
-		- Etc.
+
