@@ -165,82 +165,106 @@ Ellie reaches the deepest corner of the forest, the final battle begins. After a
 
 ### 3.4 Gameplay 
 
-The player controls Ellie with WASD keys and aims with the mouse. To progress in the game the player moves from room to room while fighting enemies. The enemies are passive until provoked or approached, when on offensive they start shooting and moving towards the player. Upon taking damage the player loses "health" and when it reaches zero, the game ends. When the player kills an enemy, there's a chance of an item dropping.
+The player controls Ellie with WASD keys and aims with the mouse. To progress in the game the player moves from room to room while fighting enemies. The enemies are passive until provoked or approached, when on offensive they start shooting and moving towards the player. Upon taking damage the player loses "health" and when it reaches zero, the game ends. When the player kills an enemy, there's a chance of an item dropping. 
 
-There are several items in the game. Different kinds of modern weapons, like pistols, rifles and shotguns. Enemies can also drop health and ammunition. Enemies statistics, like health and power depends on random chance, progression and the weapon type. The game also has bosses which are located in the last room of the level. 
+There are several items in the game. Different kinds of modern weapons, like pistols, rifles and shotguns. Enemies can also drop health and ammunition. Enemy statistics, like health and power depends on random chance, progression and the weapon type. The player has three slot inventory, which can be filled with different weapons. There's also a fourth slot which is reserved for a melee weapons (stick). If the player picks up a weapon while the inventory is full, the equipped weapon is swapped. 
 
-Levels are proceduraly combined from pre-designed areas to make the gameplay unique every time. When player enters an area, the pathways are locked until he clears the area from enemies. After clearing the enemies player can choose a path, if the area has several pathways.  
-
-<Go into as much detail as needs be>
-<Spare no detail>
-<Combine this with the game mechanics section above>
+Levels are proceduraly combined from pre-designed areas to make the gameplay unique every time. When player enters an area, the pathways are locked until he clears the area from enemies. After clearing the enemies player can choose a path, if the area has several pathways. When the player reaches the last room, they are challenged by a boss. The bosses have different AI from the normal enemies. The bosses also have unique fighting abilities like laser eyes. 
 
 ## 4. Assets Needed
 
 ### 4.1 2D
-- Textures
-	- Environment Textures
-- Heightmap data (If applicable)
-	- List required data required - Example: DEM data of the entire UK.
-- Etc.
+- Textures   
+    - Environment   
+	- Grass   
+        - Transparent   
+        - Dirt   
+        - Rocky ground   
+    - Model Textures
+        - Girl
+        - Boss
+        - Rabbit
+        - Teddy-bear        
+    - Simple weapon textures
+        - Pistol
+        - Rifle
+        - Shotgun
+        - Stick
+        - Rocket launcher
+        - Laser
+        - Minigun      
+    - Other   
+        - Blood splash        
+
 ### 4.2 3D
 - Characters List
-	- Character #1
-	- Character #2
-	- Character #3
-	- etc.
-- Environmental Art Lists
-	- Example #1
-	- Example #2 
-	- Example #3
-	- etc.
-### 4.3 Sound
-- Sound List (Ambient)
-	- Outside
-		- Level 1
-		- Level 2 
-		- Level 3
-		- etc.
-	- Inside
-	        - Level 1
-		- Level 2
-		- Level 3
-		- etc.
+        - Girl
+        - Teddy
+        - Boss (Big teddy)
+        - Bunny
 
+- Environmental Art Lists
+	- Rocks
+	- Trees
+	- Tree stumps
+	- Bushes
+        - Grass
+        - Water
+
+### 4.3 Sound
+- Sound ambient
+	- Forest
 
 - Sound List (Player)
-	- Character Movement Sound List
-		- Example 1
-		- Example 2
-- etc. 
-	- Character Hit / Collision Sound list
-- Example 1
-		- Example 2
-- etc.
-	- Character on Injured / Death sound list
-		- Example 1
-		- Example 2
-		- etc.
+	- Moving (steps)
+        - Shoot
+        - Getting hit
+        - Blood splash
+        - Death sound
+        - Reload sound
+        - One liners
 
 - Code
 - Character Scripts (Player Pawn/Player Controller)
+        - PlayerMovement
+        - CameraMovement
+        - WeaponSystem
+        - Inventory
+        - Stats
+        - PlayerAnimation
+
 - Ambient Scripts (Runs in the background)
-- Example
+        - Level Generation
+        - Entrances
+        - Music
+        - EnvironmentAnimations
+
 - NPC Scripts
-	- Example
-	- etc.
+	- ItemDropping
+        - WeaponSystem
+        - Stats
+        - AI
+        - Spawning
+- Boss
 ### 4.4 Animation
 - Environment Animations 
-	- Example
-	- etc.
-- Character Animations 
-	- Player
-- Example 
-- etc.
-	- NPC
-		- Example
-		- etc.
+	- Pathway entrances
 
+- Character Animations 
+	- Run
+        - Idle
+        - Shoot
+        - Hit
+        - Die
+        - Melee
+
+- NPC
+	- Run
+        - Idle
+        - Shoot
+        - Hit
+        - Die
+        - Melee
 
 ## 5. Schedule
 - <Object #1>
