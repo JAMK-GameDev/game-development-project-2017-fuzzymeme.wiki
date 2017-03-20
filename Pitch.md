@@ -1,5 +1,5 @@
-##Where's my Teddy
-###If it's cute it will kill you!
+## Where's my Teddy   
+### If it's cute it will kill you!   
 
 In a world where an evil magic   
  starts turning cute things into evil.   
@@ -21,4 +21,4 @@ In a world where an evil magic
  every game.    
    
  To sum it:    
- ###Guns, gore and extreme cuteness!   
+ ### Guns, gore and extreme cuteness!      
