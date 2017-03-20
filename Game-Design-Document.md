@@ -149,24 +149,28 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
 - Pause/unpause    
        - (SPACE) key to freeze the game or to continue it<Details>
 
--Open/close menu
+- Open/close menu
        - (ESC) Key to pause and enter the menu
 
 ## 3. Story and Gameplay
 
-### 3.1 Story (Brief)
+### 3.1 Story
 
-<The Summary or TL;DR version of below>
+The story revolves around a little girl called Ellie. She lives in a happy small town near a forest.   
+Her daily life is shattered when a dark magical force starts rising in the forest. The source of the magical force is a sad, ugly and broken hearted teddy-bear Azazel. To get revenge for being called ugly, he starts to turn cute things into evil followers. 
 
-### 3.2 Story (Detailed)
+Ellie's beloved teddy-bear Lucas gets kidnapped by Azazel, because Lucas is the cutest and most loved teddy-bear in the world. To save Lucas before he gets turned, Ellie starts a bloody journey into dark deep forest. Azazel commands his evil followers to stop Ellie, while he tries to gather the power to turn Lucas into evil.
 
-<Go into as much detail as needs be>
-<Spare no detail>
-<Use Mind Mapping software to get your point across>
+Ellie reaches the deepest corner of the forest, the final battle begins. After achieving victory Ellie walks out of the forest while smiling at the bloody corpses of the former cute things. 
 
-### 3.3 Gameplay (Brief)
-<The Summary version of below>
-### 3.4 Gameplay (Detailed)
+### 3.4 Gameplay 
+
+The player controls Ellie with WASD keys and aims with the mouse. To progress in the game the player moves from room to room while fighting enemies. The enemies are passive until provoked or approached, when on offensive they start shooting and moving towards the player. Upon taking damage the player loses "health" and when it reaches zero, the game ends. When the player kills an enemy, there's a chance of an item dropping.
+
+There are several items in the game. Different kinds of modern weapons, like pistols, rifles and shotguns. Enemies can also drop health and ammunition. Enemies statistics, like health and power depends on random chance, progression and the weapon type. The game also has bosses which are located in the last room of the level. 
+
+Levels are proceduraly combined from pre-designed areas to make the gameplay unique every time. When player enters an area, the pathways are locked until he clears the area from enemies. After clearing the enemies player can choose a path, if the area has several pathways.  
+
 <Go into as much detail as needs be>
 <Spare no detail>
 <Combine this with the game mechanics section above>
