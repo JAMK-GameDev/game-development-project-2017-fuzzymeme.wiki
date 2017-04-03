@@ -189,7 +189,7 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Pistol
         - Rifle
         - Shotgun
-        - Stick
+        - Baseball bat
         - Rocket launcher
         - Laser
         - Minigun      
@@ -210,6 +210,15 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 	- Bushes
         - Grass
         - Water
+
+- Weapons
+        - Pistol
+        - Rifle
+        - Shotgun
+        - Baseball bat
+        - Rocket launcher
+        - Laser
+        - Minigun 
 
 ### 4.3 Sound
 - Sound ambient
