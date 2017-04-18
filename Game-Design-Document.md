@@ -84,7 +84,7 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
 
 ### 2.1 Core Loop
 
-![core loop](http://student.labranet.jamk.fi/~H8566/core%20loop.png)   
+![core loop](http://student.labranet.jamk.fi/~H8566/coreloop.png)   
    
 - Loot: Loot different weapons and medicine from dead enemies.   
 - Fight: Kill enemies, dodge bullets and survive.   
