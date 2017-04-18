@@ -172,12 +172,14 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Teddy   
         - Boss (Big teddy)   
         - Bunny   
+   
 - Environmental Art Lists   
 	- Rocks   
 	- Trees   
 	- Tree stumps   
         - Bushes   
-        - Tree trunks   
+        - Tree trunks  
+    
 - Weapons   
         - Pistol   
         - Rifle   
@@ -185,12 +187,12 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Stick   
 
    
-### 4.3 Sound
+### 4.3 Sound   
 - Music    
-        - Main music   
+    - Main music   
 
 - Sound List (Player)   
-	- Moving (steps)   
+        - Moving (steps)   
         - Shoot   
         - Getting hit   
         - Blood splash   
