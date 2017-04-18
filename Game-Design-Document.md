@@ -39,7 +39,7 @@ Copyright info and credits and whatnot.
 ### 1.3 Targeted platforms
 - PC (Steam)   
 
-### 1.5 Influences (Brief)
+### 1.4 Influences (Brief)
 - Nuclear Throne
         - Roguelite action game with modern weaponry. Free WASD movement and free aiming with mouse.
 - Binding of Isaac
@@ -47,7 +47,7 @@ Copyright info and credits and whatnot.
 - Happy Tree Friends
 	- Gore and cuteness.
 
-### 1.6 The elevator Pitch
+### 1.5 The elevator Pitch
 If it's cute it will kill you!   
    
 In a world where an evil magic   
@@ -73,7 +73,7 @@ To sum it:
    
 Guns, gore and extreme cuteness!   
 
-### 1.8 Project Description
+### 1.6 Project Description
 
 The project has only eight weeks to be finished and there are six members in the development team. The project emphasizes on good mechanics, because five out of six members of the team are programmers. The project will be done in Unity3D, to save time. The game uses 3D graphics to illustrate the contrast between gore and cuteness. To save time, free assets might be used. 
 
@@ -133,7 +133,7 @@ Ellie's beloved teddy-bear Lucas gets kidnapped by Azazel, because Lucas is the 
 
 Ellie reaches the deepest corner of the forest, the final battle begins. After achieving victory Ellie walks out of the forest while smiling at the bloody corpses of the former cute things. 
 
-### 3.4 Gameplay 
+### 3.2 Gameplay 
 
 The player controls Ellie with WASD keys and aims with the mouse. To progress in the game the player moves from room to room while fighting enemies. The enemies are passive until provoked or approached, when on offensive they start shooting and moving towards the player. Upon taking damage the player loses "health" and when it reaches zero, the game ends. When the player kills an enemy, there's a chance of an item dropping. 
 
@@ -148,7 +148,7 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
     - Environment   
 	- Grass   
         - Transparent   
-        - Dirt      
+        - Dirt   
         - Rocky ground   
 
     - Model Textures   
@@ -259,8 +259,7 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Idle   
         - Hold weapon   
         - Transform (stands up)   
-     - Boss
-        - 
+     - Boss   
+        - asd   
 
-## 5. Schedule   
    
