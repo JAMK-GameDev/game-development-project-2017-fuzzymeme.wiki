@@ -4,7 +4,7 @@
 ## Index
 1. [**Overview**](#1-overview)   
 1.1 [Theme](#11-theme)   
-1.2 [Core Gameplay Mechanics (Brief)](#12-core-gameplay-mechanics-(brief))   
+1.2 [Core Gameplay Mechanics (Brief)](#12-core-gameplay-mechanics)   
 1.3 [Targeted platforms](#13-targeted-platforms)   
 1.4 [Influences](#14-influences)   
 1.5 [The elevator Pitch](#15-the-elevator-pitch)   
