@@ -1,13 +1,12 @@
 ## Where's My Teddy
 ### Design Document
-Copyright info and credits and whatnot.
 
 ## Index
 1. [**Overview**](#1-overview)   
 1.1 [Theme](#11-theme)   
-1.2 [Core Gameplay Mechanics (Brief)](#12-core-gameplay-mechanics-[brief])   
-1.3 [Targeted platforms](#13-target-platforms)   
-1.4 [Influences (Brief)](#14-influences)   
+1.2 [Core Gameplay Mechanics (Brief)](#12-core-gameplay-mechanics-(brief))   
+1.3 [Targeted platforms](#13-targeted-platforms)   
+1.4 [Influences](#14-influences)   
 1.5 [The elevator Pitch](#15-the-elevator-pitch)   
 1.6 [Project Description](#16-project-description(detailed))   
 2. [**What sets this project apart?**](#2-what-sets-this-project-apart)   
@@ -40,7 +39,7 @@ Copyright info and credits and whatnot.
 ### 1.3 Targeted platforms
 - PC (Steam)   
 
-### 1.4 Influences (Brief)
+### 1.4 Influences
 - Nuclear Throne
         - Roguelite action game with modern weaponry. Free WASD movement and free aiming with mouse.
 - Binding of Isaac
