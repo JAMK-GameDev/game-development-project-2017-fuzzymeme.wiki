@@ -250,11 +250,11 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
    
 - NPC   
      - Teddy   
-	- Run   
+        - Run   
         - Idle   
         - Hold weapon   
      - Bunny   
-	- Run   
+        - Run   
         - Idle   
         - Hold weapon   
         - Transform (stands up)   
