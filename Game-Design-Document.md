@@ -177,15 +177,14 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 	- Rocks   
 	- Trees   
 	- Tree stumps   
-	- Bushes   
-        - Grass   
+        - Bushes   
         - Tree trunks   
-
+    
 - Weapons   
         - Pistol   
         - Rifle   
         - Shotgun   
-        - Stick    
+        - Stick   
 
    
 ### 4.3 Sound
