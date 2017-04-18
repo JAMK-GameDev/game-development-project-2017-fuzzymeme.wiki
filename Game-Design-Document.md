@@ -82,6 +82,15 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
 ## 2. What sets this game apart?
 - The theme which contrasts gore and cuteness. 
 
+### 2.1 Core Loop
+
+![core loop](http://student.labranet.jamk.fi/~H8566/core%20loop.png)   
+   
+- Loot: Loot different weapons and medicine from dead enemies.   
+- Fight: Kill enemies, dodge bullets and survive.   
+- Complete levels: Find the exit after you've killed all the enemies.   
+- Battle the boss: Use your loots wisely to battle the boss.   
+- Die: The game is over if you die.   
 ### 2.1 Core Gameplay Mechanics (Detailed)
 
 - Moving    
