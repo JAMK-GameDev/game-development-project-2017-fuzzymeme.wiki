@@ -7,11 +7,10 @@ Copyright info and credits and whatnot.
 1.1 [Theme / Setting / Genre](#11-Theme-/-Setting-/-Genre)   
 1.2 [Core Gameplay Mechanics Brief](#12-Core-Gameplay-Mechanics-(brief))   
 1.3 [Targeted platforms](#13-Target-platforms)   
-1.4 [Project Scope](#14-project-scope)   
-1.5 [Influences (Brief)](#15-influences)   
-1.6 [The elevator Pitch](#16-the-elevator-pitch)   
-1.7 [Project Description](#17-project-description(Detailed))   
-2. [*What sets this project apart?*](#2-What-Sets-This-Project-Apart)   
+1.4 [Influences (Brief)](#14-influences)   
+1.5 [The elevator Pitch](#15-the-elevator-pitch)   
+1.6 [Project Description](#16-project-description(Detailed))   
+2. [**What sets this project apart?**](#2-What-Sets-This-Project-Apart)   
 2.1 [Core Gameplay Mechanics (Detailed)](#21-Core-Gameplay-Mechanics(Detailed))   
 3. [**Story and Gameplay**](#3-Story-and-Gameplay)   
 3.1 [Story (Brief)](#31-Story-(Brief))   
@@ -24,13 +23,12 @@ Copyright info and credits and whatnot.
 4.3 [Sound](#43-Sound)   
 4.4 [Code](#44-Code)   
 4.5 [Animation](#45-Animation)   
-5. [**Schedule**](#5-Schedule)   
 
 
 ## 1. Overview
 
 ### 1.1 Theme / Setting / Genre
-- Gory action rogue-like game in a dark magical forest. Where's my teddy plays with the contrast between gore and cuteness.   
+- Gory action roguelite game in a dark magical forest. Where's my teddy plays with the contrast between gore and cuteness.   
 ### 1.2 Core Gameplay Mechanics (Brief)    
 - Moving    
 - Aiming    
@@ -40,34 +38,10 @@ Copyright info and credits and whatnot.
 - Pause/unpause    
 ### 1.3 Targeted platforms
 - PC (Steam)   
-### 1.4 Project Scope 
-- 8 weeks
-- Zero budget
-- 1620 hours
-- Six team members: 
-	- Eppu Heilimo
-	    - Producer, programming, art
-	    - 4500€/month
- 
-	- Joeli Pikkarainen
-	    - Programming
-	    - 4500€/month
- 
-	- Johannes Neubauer
-	    - Programming, Level design
-	    - 4500€/month
- 
-	- Juho Nissi
-	    - Programming, Audio
-	    - 4500€/month
- 
-	- Matthias Schmidinger
-	    - programming
-	    - 4500€/month
 
 ### 1.5 Influences (Brief)
 - Nuclear Throne
-        - Rogue-like action game with modern weaponry. Free WASD movement and free aiming with mouse.
+        - Roguelite action game with modern weaponry. Free WASD movement and free aiming with mouse.
 - Binding of Isaac
 	- Procedural levels using pre-designed areas
 - Happy Tree Friends
@@ -89,7 +63,7 @@ Pick up different kinds of modern
 weapons to help her in the battle. Stay alive,   
 since death means game over!   
    
-The game is rogue-like action game which surprises   
+The game is roguelite action game which surprises   
 you with weird contrasts between gore and cuteness.   
 Levels are generated proceduraly from   
 pre-designed areas to ensure different experience in   
