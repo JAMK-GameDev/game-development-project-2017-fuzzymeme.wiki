@@ -47,10 +47,6 @@ Copyright info and credits and whatnot.
 - Six team members: 
 	- Eppu Heilimo
 	    - Producer, programming, art
-	    - 0€/month
- 
-	- Harri Vastamäki
-	    - Art
 	    - 4500€/month
  
 	- Joeli Pikkarainen
@@ -142,7 +138,7 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
        - Pressing the (F) key drops the weapon and frees the slot 
 
 - Swap weapons    
-       - (1,2,3,4) Keys to switch between your weapon-slots or using scroll-wheel (M2)
+       - (1,2,3,4) Keys to switch between your weapon-slots
          - Slot 4 is a melee weapon, which you can not drop
          - Slot 1 to 3 represent weapons you can pick up and use during your adventure
 
@@ -167,76 +163,74 @@ Ellie reaches the deepest corner of the forest, the final battle begins. After a
 
 The player controls Ellie with WASD keys and aims with the mouse. To progress in the game the player moves from room to room while fighting enemies. The enemies are passive until provoked or approached, when on offensive they start shooting and moving towards the player. Upon taking damage the player loses "health" and when it reaches zero, the game ends. When the player kills an enemy, there's a chance of an item dropping. 
 
-There are several items in the game. Different kinds of modern weapons, like pistols, rifles and shotguns. Enemies can also drop health and ammunition. Enemy statistics, like health and power depends on random chance, progression and the weapon type. The player has three slot inventory, which can be filled with different weapons. There's also a fourth slot which is reserved for a melee weapons (stick). If the player picks up a weapon while the inventory is full, the equipped weapon is swapped. 
+There are several items in the game. Different kinds of modern weapons, like pistols, rifles and shotguns. Enemies can also drop health. Enemy statistics, like health and power depends on random chance, progression and the weapon type. The player has three slot inventory, which can be filled with different weapons. There's also a fourth slot which is reserved for a melee weapons (stick). If the player picks up a weapon while the inventory is full, the equipped weapon is swapped. 
 
-Levels are proceduraly combined from pre-designed areas to make the gameplay unique every time. When player enters an area, the pathways are locked until he clears the area from enemies. After clearing the enemies player can choose a path, if the area has several pathways. When the player reaches the last room, they are challenged by a boss. The bosses have different AI from the normal enemies. The bosses also have unique fighting abilities like laser eyes. 
+Levels are proceduraly combined from pre-designed areas to make the gameplay unique every time. When player enters an area, the pathways are locked until he clears the area from enemies. After clearing the enemies player can choose a path, if the area has several pathways. When the player reaches the last room, they are challenged by a boss. The bosses have different AI from the normal enemies. The bosses also have unique fighting abilities like different magical skills.
 
-## 4. Assets Needed
+## 4. Assets
 
-### 4.1 2D
+### 4.1 2D   
 - Textures   
     - Environment   
 	- Grass   
         - Transparent   
-        - Dirt   
+        - Dirt      
         - Rocky ground   
-    - Model Textures
-        - Girl
-        - Boss
-        - Rabbit
+
+    - Model Textures   
+        - Girl   
+        - Boss   
+        - Rabbit   
         - Teddy-bear        
-    - Simple weapon textures
-        - Pistol
-        - Rifle
-        - Shotgun
-        - Baseball bat
-        - Rocket launcher
-        - Laser
-        - Minigun      
+
+    - Simple weapon textures   
+        - Pistol   
+        - Rifle   
+        - Shotgun   
+        - Stick      
+
     - Other   
         - Blood splash        
 
-### 4.2 3D
-- Characters List
-        - Girl
-        - Teddy
-        - Boss (Big teddy)
-        - Bunny
+### 4.2 3D   
+- Characters List   
+        - Girl   
+        - Teddy   
+        - Boss (Big teddy)   
+        - Bunny   
+   
+- Environmental Art Lists   
+	- Rocks   
+	- Trees   
+	- Tree stumps   
+	- Bushes   
+        - Grass   
+        - Tree trunks   
 
-- Environmental Art Lists
-	- Rocks
-	- Trees
-	- Tree stumps
-	- Bushes
-        - Grass
-        - Water
+- Weapons   
+        - Pistol   
+        - Rifle   
+        - Shotgun   
+        - Stick    
 
-- Weapons
-        - Pistol
-        - Rifle
-        - Shotgun
-        - Baseball bat
-        - Rocket launcher
-        - Laser
-        - Minigun 
-
+   
 ### 4.3 Sound
-- Sound ambient
-	- Forest
+- Music    
+        - Main music   
 
-- Sound List (Player)
-	- Moving (steps)
-        - Shoot
-        - Getting hit
-        - Blood splash
-        - Death sound
-        - Reload sound
-        - One liners
+- Sound List (Player)   
+	- Moving (steps)   
+        - Shoot   
+        - Getting hit   
+        - Blood splash   
+        - Death sound   
+        - Reload sound   
+        - One liners   
 
 ### 4.4 Code   
-- Character Scripts   
+- Character Scripts      
         - PlayerMovement   
-        - CameraMovement   
+        - CameraMovement      
         - WeaponSystem   
         - Inventory   
         - Stats   
@@ -247,38 +241,52 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Entrances   
         - Music   
         - EnvironmentAnimations   
+        - Level (Area based operations)   
+        - Game manager   
+        - Minimap   
+        - Enemy Spawner   
 
 - NPC Scripts   
 	- ItemDropping   
         - WeaponSystem   
         - Stats   
-        - AI   
+        - TeddyAI   
+        - BunnyAI      
+        - BaseAI   
         - Spawning   
 - Boss   
-        - AI   
+        - BossAI   
         - ItemDropping   
         - WeaponSystem   
         - Stats   
+   
+- Shaders   
+        - Minimap shader   
+        - FogOfWar shader   
 
 ### 4.5 Animation
-- Environment Animations 
-	- Pathway entrances
+- Environment Animations    
+	- Pathway entrances   
 
 - Character Animations 
-	- Run
-        - Idle
-        - Shoot
-        - Hit
-        - Die
-        - Melee
+	- Run (Forward, Backward, Left, Right)   
+        - Hold weapon, upper body (One handed, Two handed, Melee)   
+        - Idle   
+        - Shoot   
+        - Melee   
+   
+- NPC   
+     - Teddy   
+	- Run   
+        - Idle   
+        - Hold weapon   
+     - Bunny   
+	- Run   
+        - Idle   
+        - Hold weapon   
+        - Transform (stands up)   
+     - Boss
+        - 
 
-- NPC
-	- Run
-        - Idle
-        - Shoot
-        - Hit
-        - Die
-        - Melee
-
-## 5. Schedule
-
+## 5. Schedule   
+   
