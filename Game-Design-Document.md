@@ -24,6 +24,8 @@
 
 ## 1. Overview
 
+Paper prototype video [download.](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/raw/master/Paper%20prototype.avi)
+
 ### 1.1 Theme
 - Gory action roguelite game in a dark magical forest. Where's my teddy plays with the contrast between gore and cuteness.   
 ### 1.2 Core Gameplay Mechanics (Brief)    
