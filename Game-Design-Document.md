@@ -146,7 +146,7 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 ### 4.1 2D   
 - Textures   
     - Environment   
-	- Grass   
+        - Grass   
         - Transparent   
         - Dirt   
         - Rocky ground   
