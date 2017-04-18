@@ -4,7 +4,7 @@ Copyright info and credits and whatnot.
 
 ## Index
 1. [**Overview**](#1-overview)   
-1.1 [Theme](#11-Theme)   
+1.1 [Theme](#11-theme)   
 1.2 [Core Gameplay Mechanics (Brief)](#12-Core-Gameplay-Mechanics-[brief])   
 1.3 [Targeted platforms](#13-Target-platforms)   
 1.4 [Influences (Brief)](#14-influences)   
