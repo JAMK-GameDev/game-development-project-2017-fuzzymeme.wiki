@@ -4,7 +4,7 @@
 ## Index
 1. [**Overview**](#1-overview)   
 1.1 [Theme](#11-theme)   
-1.2 [Core Gameplay Mechanics (Brief)](#12-core-gameplay-mechanics) 
+1.2 [Core Gameplay Mechanics (Brief)](#12-core-gameplay-mechanics)    
 1.3 [Core Loop](#13-core-loop)     
 1.4 [Targeted platforms](#14-targeted-platforms)   
 1.5 [Influences](#15-influences)   
