@@ -168,23 +168,23 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 
 ### 4.2 3D   
 - Characters List   
-        - Girl   
-        - Teddy   
-        - Boss (Big teddy)   
-        - Bunny   
+    - Girl   
+    - Teddy   
+    - Boss (Big teddy)   
+    - Bunny   
    
 - Environmental Art Lists   
-	- Rocks   
-	- Trees   
-	- Tree stumps   
-        - Bushes   
-        - Tree trunks  
+    - Rocks   
+    - Trees   
+    - Tree stumps   
+    - Bushes   
+    - Tree trunks  
     
 - Weapons   
-        - Pistol   
-        - Rifle   
-        - Shotgun   
-        - Stick   
+    - Pistol   
+    - Rifle   
+    - Shotgun   
+    - Stick   
 
    
 ### 4.3 Sound   
@@ -192,61 +192,61 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
     - Main music   
 
 - Sound List (Player)   
-        - Moving (steps)   
-        - Shoot   
-        - Getting hit   
-        - Blood splash   
-        - Death sound   
-        - Reload sound   
-        - One liners   
+    - Moving (steps)   
+    - Shoot   
+    - Getting hit   
+    - Blood splash   
+    - Death sound   
+    - Reload sound   
+    - One liners   
 
 ### 4.4 Code   
 - Character Scripts      
-        - PlayerMovement   
-        - CameraMovement      
-        - WeaponSystem   
-        - Inventory   
-        - Stats   
-        - PlayerAnimation   
+    - PlayerMovement   
+    - CameraMovement      
+    - WeaponSystem   
+    - Inventory   
+    - Stats   
+    - PlayerAnimation   
 
 - Ambient Scripts (Runs in the background)   
-        - Level Generation   
-        - Entrances   
-        - Music   
-        - EnvironmentAnimations   
-        - Level (Area based operations)   
-        - Game manager   
-        - Minimap   
-        - Enemy Spawner   
+    - Level Generation   
+    - Entrances   
+    - Music   
+    - EnvironmentAnimations   
+    - Level (Area based operations)   
+    - Game manager   
+    - Minimap   
+    - Enemy Spawner   
 
 - NPC Scripts   
-	- ItemDropping   
-        - WeaponSystem   
-        - Stats   
-        - TeddyAI   
-        - BunnyAI      
-        - BaseAI   
-        - Spawning   
+    - ItemDropping   
+    - WeaponSystem   
+    - Stats   
+    - TeddyAI   
+    - BunnyAI      
+    - BaseAI   
+    - Spawning   
 - Boss   
-        - BossAI   
-        - ItemDropping   
-        - WeaponSystem   
-        - Stats   
+    - BossAI   
+    - ItemDropping   
+    - WeaponSystem   
+    - Stats   
    
 - Shaders   
-        - Minimap shader   
-        - FogOfWar shader   
+    - Minimap shader   
+    - FogOfWar shader   
 
 ### 4.5 Animation
 - Environment Animations    
-	- Pathway entrances   
+    - Pathway entrances   
 
 - Character Animations 
-	- Run (Forward, Backward, Left, Right)   
-        - Hold weapon, upper body (One handed, Two handed, Melee)   
-        - Idle   
-        - Shoot   
-        - Melee   
+    - Run (Forward, Backward, Left, Right)   
+    - Hold weapon, upper body (One handed, Two handed, Melee)   
+    - Idle   
+    - Shoot   
+    - Melee   
    
 - NPC   
      - Teddy   
