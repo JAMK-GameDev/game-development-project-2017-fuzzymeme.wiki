@@ -151,13 +151,13 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 
 ### 3.3 Characters
 - Main Character Ellie   
-[Ellie Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/EllieFrontSmall.png) [Ellie Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/EllieSideSmall.png)   
+![Ellie Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/EllieFrontSmall.png) ![Ellie Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/EllieSideSmall.png)   
 - Boss Azazel   
-[Azazel Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/AzazelFront.png) [Azazel Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/AzazelSide.png)   
+![Azazel Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/AzazelFront.png) ![Azazel Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/AzazelSide.png)   
 - Enemy Bunny   
-[Bunny Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/BunnyFrontSmall.png) [Bunny Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/BunnySideSmall.png)   
+![Bunny Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/BunnyFrontSmall.png) ![Bunny Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/BunnySideSmall.png)   
 - Enemy Teddy   
-[Teddy Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddyFront.png) [Teddy Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddySide.png)   
+![Teddy Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddyFront.png) ![Teddy Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddySide.png)   
 
 ## 4. Assets
 
