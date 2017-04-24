@@ -267,6 +267,10 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
         - Hold weapon   
         - Transform (stands up)   
      - Boss   
-        - asd   
+        - Run (Forward, Backward)
+        - Cast spell (One handed, Two Handed [Lowerbody])
+        - Die (Lowerbody, upperbody)
+        - Idle (Lowerbody, upperbody)
+         
 
    
