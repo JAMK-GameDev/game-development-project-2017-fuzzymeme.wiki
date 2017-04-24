@@ -3,3 +3,4 @@
 [Pitch](Pitch)   
 [Game Design Document](Game-Design-Document)   
 [Self Evaluation](Evaluation)     
+[Cheat codes](Cheats)    
