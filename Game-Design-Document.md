@@ -83,7 +83,7 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
 
 ### 2.1 Core Loop
 
-![core loop](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/coreloop.png)   
+![core loop](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/coreloop.png)   
    
 - Loot: Loot different weapons and medicine from dead enemies.   
 - Fight: Kill enemies, dodge bullets and survive.   
@@ -148,6 +148,16 @@ The player controls Ellie with WASD keys and aims with the mouse. To progress in
 There are several items in the game. Different kinds of modern weapons, like pistols, rifles and shotguns. Enemies can also drop health. Enemy statistics, like health and power depends on random chance, progression and the weapon type. The player has three slot inventory, which can be filled with different weapons. There's also a fourth slot which is reserved for a melee weapons (stick). If the player picks up a weapon while the inventory is full, the equipped weapon is swapped. 
 
 Levels are proceduraly combined from pre-designed areas to make the gameplay unique every time. When player enters an area, the pathways are locked until he clears the area from enemies. After clearing the enemies player can choose a path, if the area has several pathways. When the player reaches the last room, they are challenged by a boss. The bosses have different AI from the normal enemies. The bosses also have unique fighting abilities like different magical skills.
+
+### 3.3 Characters
+- Main Character Ellie   
+[Ellie Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/EllieFrontSmall.png) [Ellie Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/EllieSideSmall.png)   
+- Boss Azazel   
+[Azazel Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/AzazelFront.png) [Azazel Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/AzazelSide.png)   
+- Enemy Bunny   
+[Bunny Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/BunnyFrontSmall.png) [Bunny Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/BunnySideSmall.png)   
+- Enemy Teddy   
+[Teddy Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddyFront.png) [Teddy Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddySide.png)   
 
 ## 4. Assets
 
