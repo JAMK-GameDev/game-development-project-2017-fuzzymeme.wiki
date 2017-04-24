@@ -1,3 +1,5 @@
+Activated by pressing key i in the game. Write the code in the console and press enter.
+
 **Cheat codes:**                                     
 * make me johannes    
    - Normal stats
