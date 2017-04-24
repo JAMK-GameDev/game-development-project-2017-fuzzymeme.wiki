@@ -1,15 +1,15 @@
-Eppu   
-Comments:   
-Grade suggestion:    
-Joeli   
+**Eppu**   
+Comments: 
+Grade suggestion: 5    
+**Joeli**   
 Comments:    
 Grade suggestion:    
-Johannes   
+**Johannes**   
 Comments:    
 Grade suggestion:    
-Juho   
+**Juho**   
 Comments:    
 Grade suggestion:    
-Matthias   
+**Matthias**   
 Comments:    
 Grade suggestion:    
