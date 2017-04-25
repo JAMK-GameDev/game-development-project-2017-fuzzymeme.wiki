@@ -162,6 +162,18 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 ### 3.4 Weapons
 ![Weapon_image_png](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/weapon%20matrix.PNG?raw=true)
 
+* Stick Model
+![stick_image](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/stickSprite.png?raw=true)
+
+* Shotgun Model
+![shotgun_png](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/ShotgunSprite.png?raw=true)
+
+
+* Pistol Model
+![Pistol_image](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/PistolSprite1.png?raw=true)
+
+* Riffle Model
+![Riffle Model](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/RifleSprite1.png?raw=true)
 
 ## 4. Assets
 
