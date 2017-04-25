@@ -19,4 +19,7 @@ We created a tool which allows to take a bitmap and creates a level out of it. T
 
 
 # What went wrong
-
+## Better Project Management
+Sometimes it was not abvious who is doing exaclty what.
+We gave tasks to each of us but we didn´t really set deadlines. 
+Our project manager had no real authority. If some member didn´t listen or did what he should do, the project manager had no real 
