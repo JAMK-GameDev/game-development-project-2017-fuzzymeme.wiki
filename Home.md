@@ -8,6 +8,7 @@
 [**Post Mortem**](Post-Mortem)   
 [**Self Evaluation**](Evaluation)     
 [**Cheat codes**](Cheats)    
+[**Paper prototype**](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/raw/master/Paper%20prototype.avi)   
 
 
 ## Download links  
