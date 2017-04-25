@@ -159,6 +159,10 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 - Enemy Teddy   
 ![Teddy Front](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddyFront.png) ![Teddy Side](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/TeddySide.png)   
 
+### 3.4 Weapons
+![Weapon_image_png](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/weapon%20matrix.PNG?raw=true)
+
+
 ## 4. Assets
 
 ### 4.1 2D   
