@@ -1,5 +1,6 @@
 ## Eppu   
-**Comments:**    
+**Comments:** I showed a lot of passion to the game development by doing a lot and picking up tasks which weren't popular among the team. I spent a lot of my free time to achieve my own goals to learn something new about Unity3D, while still using this time to advance the project. I used my past experiences about game development to speed up the project, especially the start. I also shared my experience by teaching the other team members and sharing my opinions about them. 
+I participated in every aspect of the project, including documentation and design.   
 **Grade suggestion: 5**    
 ## Joeli    
 **Comments:**    
