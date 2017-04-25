@@ -3,7 +3,7 @@
  Our Core Team worked really wel##l and motivated. Therefore it was possible to compensate the lost of our artist after the first 2 weeks.
 
 ## game design went smoothly
-
+The game design was done at the beginning and all members were engaging and bringing in their own ideas. Altough some ideas went in different directions, we have been able to get to a common big picture and work that out.
 
 ## Unity learning curve was great
 After doing some tutorials and trying out by ourselfs, it was easy to work with unity. There is lots of content on the internet of how to do stuff and there is a huge community you can ask. All in all it was really easy to get stuff done with unity.
