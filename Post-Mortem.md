@@ -29,3 +29,8 @@ Altough we had slack, not all member were using it regularly. So it was hard to 
 
 ## Game Perspective
 We first wanted to do a fix perspective. Later we did some tests with a free moving perspective but we had big problems to make it smooth and to make it possible for the player to be fast enough.
+
+## Motivation and attitude of some members
+There was a huge discrepancy between the motivation and the work done between each member. You could say about 80% of the work was done by 40% of the team.
+
+
