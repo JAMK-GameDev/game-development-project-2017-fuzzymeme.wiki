@@ -26,3 +26,6 @@ Our project manager had no real authority. If some member didn´t listen or did 
 
 ## Communication Problems  (with Slack)
 Altough we had slack, not all member were using it regularly. So it was hard to communicate with some members.
+
+## Game Perspective
+We first wanted to do a fix perspective. Later we did some tests with a free moving perspective but we had big problems to make it smooth and to make it possible for the player to be fast enough.
