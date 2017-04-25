@@ -3,7 +3,7 @@
 ## Documents
 [**Synopsis**](Synopsis)   
 [**Pitch**](Pitch)   
-[**Game Design Document**](Game-Design-Document)
+[**Game Design Document**](Game-Design-Document)   
 [**Game project plan**]()   
 [**Self Evaluation**](Evaluation)     
 [**Cheat codes**](Cheats)    
