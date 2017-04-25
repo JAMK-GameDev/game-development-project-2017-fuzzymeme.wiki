@@ -10,9 +10,9 @@
 
 ## expandable software architecture
 
-#selfmade toolset saved a lot of time
-
-
+## selfmade toolset saved a lot of time
+We created a tool which allows to take a bitmap and creates a level out of it. The following picture gives an impression of that:
+![image_to_Map_png](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/bitmapToMap.png?raw=true)
 
 
 
