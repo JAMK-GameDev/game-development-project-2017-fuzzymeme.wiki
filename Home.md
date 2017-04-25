@@ -1,9 +1,9 @@
 # Where's My Teddy
-[## Synopsis](Synopsis)   
-[## Pitch](Pitch)   
-[## Game Design Document](Game-Design-Document)   
-[## Self Evaluation](Evaluation)     
-[## Cheat codes](Cheats)    
+[##Synopsis](Synopsis)   
+[##Pitch](Pitch)   
+[##Game Design Document](Game-Design-Document)   
+[##Self Evaluation](Evaluation)     
+[##Cheat codes](Cheats)    
 
 ## Download links  
 [Video Zip](https://jamkstudent-my.sharepoint.com/personal/h8566_student_jamk_fi/_layouts/15/guestaccess.aspx?docid=1ac9d0d04a010490aa8c456562bc577e5&authkey=AThDQg5eBQSoLnnbS57ylbA)   
