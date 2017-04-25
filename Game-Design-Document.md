@@ -178,8 +178,7 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 <img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/Medkit2Sprite1.png?raw=true" alt="medikit1_image" style="width:100px;height:75px;">
 
 * Medikit
-<img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/Medkit3Sprite1.png?raw=true
-" alt="medikit1_image" style="width:100px;height:75px;">
+<img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/Medkit3Sprite1.png?raw=true" alt="medikit1_image" style="width:100px;height:75px;">
 
 * Strong Medikit
 <img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/Medkit3Sprite1.png?raw=true" alt="medikit1_image" style="width:100px;height:75px;">
