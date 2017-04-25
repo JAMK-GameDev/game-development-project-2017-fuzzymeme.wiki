@@ -9,6 +9,7 @@ The game design was done at the beginning and all members were engaging and brin
 After doing some tutorials and trying out by ourselfs, it was easy to work with unity. There is lots of content on the internet of how to do stuff and there is a huge community you can ask. All in all it was really easy to get stuff done with unity.
 
 ## expandable software architecture
+we tried to decouple our system and make each part as independent as possible. To achieve that we used interfaces and some polymorphism.
 
 ## selfmade toolset saved a lot of time
 We created a tool which allows to take a bitmap and creates a level out of it. The following picture gives an impression of that:
