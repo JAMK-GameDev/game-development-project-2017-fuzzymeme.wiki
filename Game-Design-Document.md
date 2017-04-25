@@ -120,9 +120,9 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
        - Pressing the (F) key drops the weapon and frees the slot 
 
 - Swap weapons    
-       - (Q , E) Keys to switch between your weapon-slots
-         - Slot 4 is a melee weapon, which you can not drop
-         - Slot 1 to 3 represent weapons or items you can pick up and use during your adventure
+       - (Q , E) Keys to switch between your weapon-slots   
+         - Slot 4 is a melee weapon, which you can not drop   
+         - Slot 1 to 3 represent weapons or items you can pick up and use during your adventure   
 
 - Pause/unpause    
        - (SPACE) key to freeze the game or to continue it    
