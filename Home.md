@@ -1,4 +1,6 @@
 # Where's My Teddy
+
+## Documents
 [**Synopsis**](Synopsis)   
 [**Pitch**](Pitch)   
 [**Game Design Document**](Game-Design-Document)   
