@@ -174,13 +174,16 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 * Riffle Model
 <img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/RifleSprite1.png?raw=true" alt="riffle_image" style="width:100px;height:75px;">
 
-* Weak Medikit
+
+### 3.5 Medikits
+
+* Weak Medikit (Heals 20 Points)
 <img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/Medkit1Sprite1.png?raw=true" alt="medikit1_image" style="width:100px;height:75px;">
 
-* Medikit
+* Medikit (Heals 50 Points)
 <img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/Medkit2Sprite1.png?raw=true" alt="medikit1_image" style="width:100px;height:75px;">
 
-* Strong Medikit
+* Strong Medikit (Heals 100 Points)
 <img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/Medkit3Sprite1.png?raw=true" alt="medikit1_image" style="width:100px;height:75px;">
 
 
