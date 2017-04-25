@@ -113,16 +113,16 @@ Aim of the project is to learn Unity3D while doing something new. Reflecting on 
          not have any ammunition left on your weapon
 
 - Pick up / drop    
-     - You can pick up weapons or other items by standing on it and pressing the (E) key
+     - You can pick up weapons or other items by standing on it and pressing the (F) key
        - If you have free slots, the picked up weapon will put in one of them
        - If not, you will drop your current weapon
-       - Drop a weapon by picking up antoher one while equipped or pressing the (F) key
+       - Drop a weapon by picking up another one while equipped or pressing the (F) key
        - Pressing the (F) key drops the weapon and frees the slot 
 
 - Swap weapons    
-       - (1,2,3,4) Keys to switch between your weapon-slots
+       - (Q , E) Keys to switch between your weapon-slots
          - Slot 4 is a melee weapon, which you can not drop
-         - Slot 1 to 3 represent weapons you can pick up and use during your adventure
+         - Slot 1 to 3 represent weapons or items you can pick up and use during your adventure
 
 - Pause/unpause    
        - (SPACE) key to freeze the game or to continue it    
