@@ -1,17 +1,17 @@
 # What went right
-## great core team
+## Great core team
  Our Core Team worked really wel##l and motivated. Therefore it was possible to compensate the lost of our artist after the first 2 weeks.
 
-## game design went smoothly
+## Game design went smoothly
 The game design was done at the beginning and all members were engaging and bringing in their own ideas. Altough some ideas went in different directions, we have been able to get to a common big picture and work that out.
 
 ## Unity learning curve was great
 After doing some tutorials and trying out by ourselfs, it was easy to work with unity. There is lots of content on the internet of how to do stuff and there is a huge community you can ask. All in all it was really easy to get stuff done with unity.
 
-## expandable software architecture
+## Expandable software architecture
 we tried to decouple our system and make each part as independent as possible. To achieve that we used interfaces and some polymorphism.
 
-## selfmade toolset saved a lot of time
+## Selfmade toolset saved a lot of time
 We created a tool which allows to take a bitmap and creates a level out of it. The following picture gives an impression of that:
 ![image_to_Map_png](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/bitmapToMap.png?raw=true)
 
