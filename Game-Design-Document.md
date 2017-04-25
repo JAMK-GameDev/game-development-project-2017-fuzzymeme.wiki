@@ -163,9 +163,9 @@ Levels are proceduraly combined from pre-designed areas to make the gameplay uni
 ![Weapon_image_png](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/WikiPictures/weapon%20matrix.PNG?raw=true)
 
 * Stick Model
-`<img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/stickSprite.png?raw=true" alt="stick" style="width:100px;height:75px;">`
+<img src="https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/stickSprite.png?raw=true" alt="stick" style="width:100px;height:75px;">
 
-![stick_image]()
+
 
 * Shotgun Model
 ![shotgun_png](https://github.com/JAMK-GameDev/game-development-project-2017-fuzzymeme/blob/master/Assets/media/UI/Resources/ShotgunSprite.png?raw=true)
