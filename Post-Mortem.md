@@ -6,7 +6,7 @@
 
 
 ## Unity learning curve was great
-
+After doing some tutorials and trying out by ourselfs, it was easy to work with unity. There is lots of content on the internet of how to do stuff and there is a huge community you can ask. All in all it was really easy to get stuff done with unity.
 
 ## expandable software architecture
 
