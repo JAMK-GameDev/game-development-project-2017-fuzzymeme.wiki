@@ -5,6 +5,7 @@
 [**Pitch**](Pitch)   
 [**Game Design Document**](Game-Design-Document)   
 [**Game project plan**](https://docs.google.com/document/d/1sCtcGseeGzqLCNvUQKOPTnsRGATZkxD71NZtkcaGAXo/edit)   
+[**Post Mortem**](Post-Mortem)
 [**Self Evaluation**](Evaluation)     
 [**Cheat codes**](Cheats)    
 
