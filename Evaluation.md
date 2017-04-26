@@ -5,7 +5,8 @@ I participated in every aspect of the project, including documentation and desig
 **Grade suggestion: 5**    
 
 ## Joeli    
-**Comments:**    I think I provided sufficient effort in making our game project. I attended to all our team meetings and was active in designing our game. I learned a lot about Unity and how things should be done in its environment. I did all the tasks that I was supposed to and implemented the to our project. I mostly did programming but also the menu and tried to do some artwork, because we didn't have artist. I think I could have taken more responsibility and be more self- imposed, but I just filled the tasks that we needed in my part. I think this project gave lot of good and usefull lessons to my future game projects.   
+**Comments:**    I think I provided sufficient effort in making our game project. I attended to all our team meetings and was active in designing our game. I learned a lot about Unity and how things should be done in it's environment. I did all the tasks that I was supposed to and implemented them to our project. I mostly did programming but also the menu and tried to do some artwork, because we didn't have artist. I think I could have taken more responsibility and be more self- imposed, but I just filled the tasks that we needed in my part. I think this project gave lot of good and usefull lessons to my future game projects.   
+   
 **Grade suggestion:3** 
    
 ## Johannes   
