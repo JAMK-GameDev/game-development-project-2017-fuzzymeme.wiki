@@ -18,5 +18,5 @@ I participated in every aspect of the project, including documentation and desig
 **Comments:**    
 **Grade suggestion:**    
 ## Matthias   
-**Comments:**    
-**Grade suggestion:**    
+**Comments:** I joined this course and had no game project experience. I think I learned quit a lot during course, speaking of Unity, C#, 3D modelling and especially the documentation and design documents which are needed in every serious game project. Furthermore, I showed up in every teammeeting and tried hard to finnish my open tasks, even tought i have been completly new to Unity and C# and, for me, it was very hard toget used to it. But therefore, I helped a lot with the documentations and i even tried with some 3D modelling and looked for some free-to-use SFX.
+**Grade suggestion: 3**    
